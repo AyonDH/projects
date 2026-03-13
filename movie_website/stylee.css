@@ -1,0 +1,132 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+/* HEADER */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#970000;
+}
+
+.header h1{
+letter-spacing:2px;
+}
+
+/* SEARCH BAR */
+
+.search-bar{
+display:flex;
+gap:10px;
+}
+
+.search-bar input{
+padding:8px;
+border:none;
+border-radius:4px;
+}
+
+.search-bar button{
+padding:8px 15px;
+border:none;
+background:white;
+color:#970000;
+cursor:pointer;
+border-radius:4px;
+}
+
+/* INFO */
+
+.info{
+padding:20px;
+opacity:0.7;
+}
+
+/* MOVIE GRID */
+
+#main{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+/* MOVIE CARD */
+
+.card{
+width:220px;
+background:#350101;
+border-radius:10px;
+overflow:hidden;
+transition:transform .3s;
+position:relative;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+/* MOVIE INFO */
+
+.movie-info{
+display:flex;
+justify-content:space-between;
+padding:10px;
+align-items:center;
+}
+
+.movie-info h3{
+font-size:16px;
+}
+
+/* RATING COLORS */
+
+.green{color:#21d07a;}
+.orange{color:#d2d531;}
+.red{color:#db2360;}
+
+/* OVERVIEW POPUP */
+
+.overview{
+background:white;
+color:black;
+padding:15px;
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+transform:translateY(100%);
+transition:transform .3s;
+font-size:14px;
+}
+
+.card:hover .overview{
+transform:translateY(0);
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:15px;
+background:#970000;
+margin-top:20px;
+}
